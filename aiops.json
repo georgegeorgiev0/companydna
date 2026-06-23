@@ -1,0 +1,91 @@
+  {
+  "company_name": "aiopsgroup",
+  "website": "aiopsgroup.com",
+  "vat_id": "unknown",
+  "founded": {
+    "value": "2019",
+    "confidence": 1.0,
+    "source": "website"
+  },
+  "headquarters": {
+    "value": "Sofia, Bulgaria",
+    "confidence": 1.0,
+    "source": "website"
+  },
+  "employees": {
+    "value": "Approximately 150",
+    "confidence": 0.8,
+    "source": "website"
+  },
+  "revenue": {
+    "value": "unknown",
+    "confidence": 0.0,
+    "source": "website"
+  },
+  "locations": {
+    "value": "Sofia (Bulgaria), Munich (Germany), New York (USA), Belgrade (Serbia), and Pune (India)",
+    "confidence": 0.8,
+    "source": "website"
+  },
+  "sector": {
+    "value": "Media and Information Services (B2B)",
+    "confidence": 1.0,
+    "source": "website"
+  },
+  "markets": [
+    "Bulgaria",
+    "India",
+    "Serbia",
+    "Germany",
+    "United States"
+  ],
+  "certifications": [
+    {
+      "name": "EAA compliance",
+      "status": "claimed",
+      "confidence": 0.7
+    }
+  ],
+  "project_types": [
+    "eCommerce strategy consulting",
+    "eCommerce system development",
+    "Platform migrations",
+    "24/7 support and monitoring",
+    "Digital accessibility solutions",
+    "eCommerce platform integration",
+    "Custom software development",
+    "AI and data analytics solutions"
+  ],
+  "cpv_families": [
+    {
+      "code": "72230000",
+      "label": "Custom software development services",
+      "reason": "Company develops custom, cloud-native software solutions leveraging AI and data analytics."
+    },
+    {
+      "code": "48100000",
+      "label": "Industry specific software package",
+      "reason": "Specializes in digital transformations within the eCommerce space, offering platform solutions."
+    },
+    {
+      "code": "72212480",
+      "label": "Sales, marketing and business intelligence software development services",
+      "reason": "Develops solutions for customer acquisition and retention using AI and data analytics."
+    },
+    {
+      "code": "72222300",
+      "label": "Information technology services",
+      "reason": "Offers a broad range of IT services including consulting, architecture, development, and support."
+    },
+    {
+      "code": "72253000",
+      "label": "Help-desk and support services",
+      "reason": "Provides 24/7 support and monitoring for eCommerce systems."
+    },
+    {
+      "code": "72212170",
+      "label": "Compliance software development services",
+      "reason": "Offers solutions focused on digital accessibility compliance."
+    }
+  ]
+}

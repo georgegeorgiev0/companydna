@@ -1,0 +1,67 @@
+{
+  "generated_from": "eCertis REST API (https://ec.europa.eu/growth/tools-databases/ecertisrest/)",
+  "countries": [
+    "de",
+    "nl",
+    "at"
+  ],
+  "note": "eCertis confirms which evidence categories are demanded and lists national equivalents; ISO names come from the curated cert_reference.json.",
+  "standards": {
+    "ISO 9001": {
+      "demanded": true,
+      "countries": [
+        "de"
+      ],
+      "ecertis_evidence_names": [
+        "Certificate by independent bodies about quality assurance standards or systems"
+      ]
+    },
+    "ISO 14001": {
+      "demanded": true,
+      "countries": [
+        "de"
+      ],
+      "ecertis_evidence_names": [
+        "Certificate by independent bodies on environmental management standards or systems"
+      ]
+    },
+    "EMAS": {
+      "demanded": true,
+      "countries": [
+        "de"
+      ],
+      "ecertis_evidence_names": [
+        "Certificate by independent bodies on environmental management standards or systems"
+      ]
+    },
+    "PQ-VOB": {
+      "demanded": true,
+      "countries": [
+        "de"
+      ],
+      "ecertis_evidence_names": [
+        "Official list of approved economic operators (works)",
+        "Official list of approved economic operators Berlin",
+        "Official list of approved economic operators (goods and services)"
+      ]
+    }
+  },
+  "national_equivalents": {
+    "de": [
+      "Auskunft aus dem Gewerbezentralregister",
+      "Bescheinigung über die Mitgliedschaft in einer Berufsgenossenschaft und darüber, dass keine Beitragszahlungsrückstände bestehen",
+      "Certificate of enrollment in a professional register for crafts",
+      "Gütezeichen Kanalbau RAL-GZ 961",
+      "Official list of approved economic operators (goods and services)",
+      "Official list of approved economic operators (works)",
+      "Official list of approved economic operators Berlin"
+    ],
+    "nl": [
+      "Certificate of Conduct for Procurement from the Central Agency Good Conduct Certificates"
+    ],
+    "at": [
+      "Central Business Register Excerpt",
+      "Central administrative penalty register"
+    ]
+  }
+}

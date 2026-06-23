@@ -1,0 +1,262 @@
+[
+  {
+    "id": "ISO 9001",
+    "name": "Quality management systems",
+    "issuer": "ISO",
+    "category": "quality",
+    "certifiable": true,
+    "construction_relevant": true,
+    "aliases": ["iso9001", "din en iso 9001", "en iso 9001", "qms", "quality management"],
+    "ecertis_evidence_category": "quality assurance standards or systems"
+  },
+  {
+    "id": "ISO 14001",
+    "name": "Environmental management systems",
+    "issuer": "ISO",
+    "category": "environmental",
+    "certifiable": true,
+    "construction_relevant": true,
+    "aliases": ["iso14001", "din en iso 14001", "en iso 14001", "ems", "environmental management"],
+    "ecertis_evidence_category": "environmental management standards or systems"
+  },
+  {
+    "id": "EMAS",
+    "name": "EU Eco-Management and Audit Scheme",
+    "issuer": "EU",
+    "category": "environmental",
+    "certifiable": true,
+    "construction_relevant": true,
+    "aliases": ["eco-management and audit scheme", "eco management and audit scheme"],
+    "ecertis_evidence_category": "environmental management standards or systems"
+  },
+  {
+    "id": "ISO 45001",
+    "name": "Occupational health and safety management systems",
+    "issuer": "ISO",
+    "category": "hse",
+    "certifiable": true,
+    "construction_relevant": true,
+    "aliases": ["iso45001", "din en iso 45001", "ohsas 18001", "ohsas18001", "occupational health and safety"],
+    "ecertis_evidence_category": null
+  },
+  {
+    "id": "ISO/IEC 27001",
+    "name": "Information security management systems",
+    "issuer": "ISO/IEC",
+    "category": "infosec",
+    "certifiable": true,
+    "construction_relevant": true,
+    "aliases": ["iso27001", "iso/iec 27001", "isms", "information security management"],
+    "ecertis_evidence_category": null
+  },
+  {
+    "id": "ISO 50001",
+    "name": "Energy management systems",
+    "issuer": "ISO",
+    "category": "energy",
+    "certifiable": true,
+    "construction_relevant": true,
+    "aliases": ["iso50001", "din en iso 50001", "energy management"],
+    "ecertis_evidence_category": null
+  },
+  {
+    "id": "ISO 37001",
+    "name": "Anti-bribery management systems",
+    "issuer": "ISO",
+    "category": "compliance",
+    "certifiable": true,
+    "construction_relevant": true,
+    "aliases": ["iso37001", "anti-bribery management", "antibribery"],
+    "ecertis_evidence_category": null
+  },
+  {
+    "id": "ISO 37301",
+    "name": "Compliance management systems",
+    "issuer": "ISO",
+    "category": "compliance",
+    "certifiable": true,
+    "construction_relevant": false,
+    "aliases": ["iso37301", "compliance management"],
+    "ecertis_evidence_category": null
+  },
+  {
+    "id": "ISO 22301",
+    "name": "Business continuity / security and resilience management systems",
+    "issuer": "ISO",
+    "category": "resilience",
+    "certifiable": true,
+    "construction_relevant": false,
+    "aliases": ["iso22301", "business continuity management", "bcms"],
+    "ecertis_evidence_category": null
+  },
+  {
+    "id": "ISO 55001",
+    "name": "Asset management systems",
+    "issuer": "ISO",
+    "category": "asset",
+    "certifiable": true,
+    "construction_relevant": true,
+    "aliases": ["iso55001", "asset management"],
+    "ecertis_evidence_category": null
+  },
+  {
+    "id": "ISO 44001",
+    "name": "Collaborative business relationship management systems",
+    "issuer": "ISO",
+    "category": "collaboration",
+    "certifiable": true,
+    "construction_relevant": false,
+    "aliases": ["iso44001", "collaborative business relationship"],
+    "ecertis_evidence_category": null
+  },
+  {
+    "id": "ISO 14064-1",
+    "name": "Greenhouse gas quantification and reporting",
+    "issuer": "ISO",
+    "category": "environmental",
+    "certifiable": true,
+    "construction_relevant": true,
+    "aliases": ["iso 14064", "iso14064", "ghg", "greenhouse gas"],
+    "ecertis_evidence_category": null
+  },
+  {
+    "id": "ISO 26000",
+    "name": "Guidance on social responsibility",
+    "issuer": "ISO",
+    "category": "social",
+    "certifiable": false,
+    "construction_relevant": false,
+    "aliases": ["iso26000", "social responsibility"],
+    "ecertis_evidence_category": null
+  },
+  {
+    "id": "EN 1090",
+    "name": "Execution of steel and aluminium structures",
+    "issuer": "CEN",
+    "category": "construction",
+    "certifiable": true,
+    "construction_relevant": true,
+    "aliases": ["en1090", "en 1090-1", "en 1090-2", "din en 1090"],
+    "ecertis_evidence_category": null
+  },
+  {
+    "id": "ISO 3834",
+    "name": "Quality requirements for fusion welding of metallic materials",
+    "issuer": "ISO",
+    "category": "construction",
+    "certifiable": true,
+    "construction_relevant": true,
+    "aliases": ["iso3834", "din en iso 3834", "welding quality"],
+    "ecertis_evidence_category": null
+  },
+  {
+    "id": "ISO 19650",
+    "name": "Information management using building information modelling (BIM)",
+    "issuer": "ISO",
+    "category": "construction",
+    "certifiable": true,
+    "construction_relevant": true,
+    "aliases": ["iso19650", "iso 19650-1", "iso 19650-2", "bim"],
+    "ecertis_evidence_category": null
+  },
+  {
+    "id": "SCC",
+    "name": "Safety Certificate Contractors",
+    "issuer": "national",
+    "category": "hse",
+    "certifiable": true,
+    "construction_relevant": true,
+    "aliases": ["scc**", "scp", "sgu", "safety certificate contractors", "vca"],
+    "ecertis_evidence_category": null
+  },
+  {
+    "id": "PQ-VOB",
+    "name": "German construction prequalification (Präqualifikation)",
+    "issuer": "national",
+    "category": "prequalification",
+    "certifiable": true,
+    "construction_relevant": true,
+    "aliases": ["praequalifikation", "praqualifikation", "präqualifikation", "pq vob", "pq-verein"],
+    "ecertis_evidence_category": "official list of approved economic operators"
+  },
+  {
+    "id": "RAL-GZ 961",
+    "name": "Gütezeichen Kanalbau (sewer and pipe construction quality mark)",
+    "issuer": "national",
+    "category": "construction",
+    "certifiable": true,
+    "construction_relevant": true,
+    "aliases": ["ral-gz 961", "ral gz 961", "guetezeichen kanalbau", "gütezeichen kanalbau"],
+    "ecertis_evidence_category": null
+  },
+  {
+    "id": "ISO/IEC 20000-1",
+    "name": "IT service management systems",
+    "issuer": "ISO/IEC",
+    "category": "it",
+    "certifiable": true,
+    "construction_relevant": false,
+    "aliases": ["iso 20000", "iso20000", "iso/iec 20000", "itsm"],
+    "ecertis_evidence_category": null
+  },
+  {
+    "id": "ISO/IEC 27017",
+    "name": "Cloud security controls",
+    "issuer": "ISO/IEC",
+    "category": "infosec",
+    "certifiable": true,
+    "construction_relevant": false,
+    "aliases": ["iso 27017", "iso27017", "cloud security"],
+    "ecertis_evidence_category": null
+  },
+  {
+    "id": "ISO/IEC 27018",
+    "name": "Protection of PII in public clouds",
+    "issuer": "ISO/IEC",
+    "category": "infosec",
+    "certifiable": true,
+    "construction_relevant": false,
+    "aliases": ["iso 27018", "iso27018", "cloud privacy", "pii"],
+    "ecertis_evidence_category": null
+  },
+  {
+    "id": "ISO/IEC 42001",
+    "name": "Artificial intelligence management system",
+    "issuer": "ISO/IEC",
+    "category": "it",
+    "certifiable": true,
+    "construction_relevant": false,
+    "aliases": ["iso 42001", "iso42001", "ai management system", "aims"],
+    "ecertis_evidence_category": null
+  },
+  {
+    "id": "ISO/IEC 17025",
+    "name": "Testing and calibration laboratory competence",
+    "issuer": "ISO/IEC",
+    "category": "laboratory",
+    "certifiable": true,
+    "construction_relevant": false,
+    "aliases": ["iso 17025", "iso17025", "laboratory competence", "testing calibration"],
+    "ecertis_evidence_category": null
+  },
+  {
+    "id": "ISO 22000",
+    "name": "Food safety management systems",
+    "issuer": "ISO",
+    "category": "food",
+    "certifiable": true,
+    "construction_relevant": false,
+    "aliases": ["iso22000", "food safety management", "fsms"],
+    "ecertis_evidence_category": null
+  },
+  {
+    "id": "ISO 13485",
+    "name": "Medical devices quality management systems",
+    "issuer": "ISO",
+    "category": "medical",
+    "certifiable": true,
+    "construction_relevant": false,
+    "aliases": ["iso13485", "medical devices qms"],
+    "ecertis_evidence_category": null
+  }
+]
